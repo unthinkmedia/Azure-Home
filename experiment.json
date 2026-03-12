@@ -1,5 +1,23 @@
 {
-  "name": "My Experiment",
-  "description": "A playground for rapid prototyping",
-  "tags": []
+  "name": "Azure Portal Home",
+  "description": "Pixel-perfect reproduction of the Azure Portal homepage featuring Azure services grid, recent/favorite resources table with tabs, navigation shortcuts, tools section with descriptions, useful links, and Azure mobile app download badges",
+  "tags": [
+    "home-page",
+    "full-width",
+    "azure-services-grid",
+    "resources-table",
+    "tabs",
+    "navigate-shortcuts",
+    "tools-grid",
+    "useful-links",
+    "azure-global-header",
+    "data-grid",
+    "page-tabs",
+    "browse-resources",
+    "navigate-portal",
+    "discover-services",
+    "view-recent-resources"
+  ],
+  "previewUrl": "https://victorious-ocean-0ea8ca710.1.azurestaticapps.net/api/projects/E14D3667-C00C-45D8-9150-A83ECBD0F297/preview/",
+  "thumbnailUrl": "https://victorious-ocean-0ea8ca710.1.azurestaticapps.net/api/projects/E14D3667-C00C-45D8-9150-A83ECBD0F297/preview/thumbnail.png"
 }

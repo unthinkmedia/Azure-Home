@@ -123,7 +123,7 @@ async function uploadBlob(
   // SAS URL format: https://account.blob.core.windows.net/container?sasToken
   // We insert the blob path between the container and the query string
   const qIndex = sasUrl.indexOf("?");
-  const baseUrl = sasUrl.substring(0, qIndex).replace(/\/+$/, "");
+  const baseUrl = sasUrl.substring(0, qIndex).replace(/\/+$/, "").replace(/([^:])\/\//g, "$1/");
   const queryString = sasUrl.substring(qIndex + 1);
   const blobUrl = `${baseUrl}/${blobPath}?${queryString}`;
 

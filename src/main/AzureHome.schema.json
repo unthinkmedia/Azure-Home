@@ -1,0 +1,28 @@
+{
+  "container": "azure",
+  "sideNav": null,
+  "title": {
+    "resourceName": "Home",
+    "pageName": null,
+    "icon": null,
+    "breadcrumbs": []
+  },
+  "commandBar": null,
+  "essentials": null,
+  "template": {
+    "kind": "custom",
+    "description": "Azure Portal Homepage with Azure services grid, Resources table with Recent/Favorite tabs, Navigate section, Tools section with descriptions, Useful links, and Azure mobile app download section. Full-width layout with no side navigation."
+  },
+  "notes": {
+    "layout": "full-width",
+    "rationale": "This is the Azure Portal home page - not a specific resource, so no side panel navigation is needed.",
+    "sections": [
+      "Azure services - horizontal scrollable grid of 9 service icons + More services arrow",
+      "Resources - table with Recent/Favorite tabs, columns: Name, Type, Last Viewed",
+      "Navigate - 4-item grid: Subscriptions, Resource groups, All resources, Dashboard",
+      "Tools - 4-item grid with icon, title, and description: Microsoft Learn, Azure Monitor, Microsoft Defender for Cloud, Cost Management",
+      "Useful links - list of 6 links: Technical Documentation, Azure Services, Recent Azure Updates, Azure Migration Tools, Find an Azure expert, Quickstart Center",
+      "Azure mobile app - App Store and Google Play download badges"
+    ]
+  }
+}
